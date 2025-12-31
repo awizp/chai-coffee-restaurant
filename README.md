@@ -1,4 +1,4 @@
-# LinkedIn Homepage - Responsive layout using TailwindCSS | Clone Repo
+# Chai - A Responsive coffee restaurant webpage using TailwindCSS
 
 A clean and responsive Coffee restaurant webpage built using HTML, CSS and TailwindCSS. Designed with a modern layout, fast loading and mobile friendly.
 
