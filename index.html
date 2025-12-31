@@ -1,0 +1,598 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- favicon -->
+  <link rel="shortcut icon" href="/assets/img/coffee-bg.png" type="image/x-icon">
+
+  <!-- tailwind css -->
+  <link rel="stylesheet" href="/src/style.css">
+
+  <!-- custom css -->
+  <link rel="stylesheet" href="/src/main.css">
+
+  <title>Chai - A Coffee shop, You love to visit always with your loved ones!</title>
+</head>
+
+<body>
+  <!-- ***** header element ***** -->
+  <header class="header_section layout_wrapper w-full" id="home">
+    <!-- ***** navbar section ***** -->
+    <nav class="navbar_section layout_container w-full flex justify-between items-center gap-3 py-5">
+      <!-- navbar logo -->
+      <a href="#" class="navbar_logo">
+        <img src="/assets/img/logo-bg.png" alt="Coffee shop logo">
+      </a>
+
+      <input type="checkbox" id="navbar_check" class="hidden">
+
+      <!-- window overlay -->
+      <label for="navbar_check" class="navbar_overlay"></label>
+
+      <div class="navbar_lists flex items-center justify-between gap-10">
+        <!-- navbar lists -->
+        <div class="navbar_links flex gap-10 justify-center items-center">
+          <a href="#about" class="font-dm-sans text-md hover:text-gold transition-colors">About</a>
+          <a href="#products" class="font-dm-sans text-md hover:text-gold transition-colors">Products</a>
+          <a href="#price" class="font-dm-sans text-md hover:text-gold transition-colors">Pricing</a>
+          <a href="#gallery" class="font-dm-sans text-md hover:text-gold transition-colors">Gallery</a>
+
+          <!-- navbar close -->
+          <label for="navbar_check" class="navbar_close block md:hidden">
+            <ion-icon name="close" class="text-gold text-2xl"></ion-icon>
+          </label>
+        </div>
+
+        <!-- navbar button -->
+        <a href="#"
+          class="navbar_button border border-gold rounded-full px-4 py-2 cursor-pointer text-gold hover:bg-gold hover:text-white transition-colors">
+          <p class="font-dm-sans text-md">Book A Table</p>
+        </a>
+      </div>
+
+      <!-- navbar hamburger -->
+      <label for="navbar_check" class="navbar_hamburger">
+        <div class="w-[40px] flex flex-col gap-2 justify-center items-center cursor-pointer">
+          <div class="w-[30px] h-0.5 rounded bg-gold self-baseline"></div>
+          <div class="w-[30px] h-0.5 rounded bg-gold"></div>
+          <div class="w-[30px] h-0.5 rounded bg-gold self-baseline"></div>
+        </div>
+      </label>
+
+    </nav>
+  </header>
+
+  <!-- ***** main element ***** -->
+  <main class="main_section">
+    <!-- ***** hero section ***** -->
+    <section class="hero_section layout_wrapper">
+      <div class=" layout_container flex flex-col md:flex-row gap-5 justify-between items-center w-full py-16">
+
+        <!-- hero content -->
+        <div class="w-full z-10 flex flex-col justify-between items-start gap-5">
+          <h3 class="text-gold flex gap-3 items-center">
+            <div class="flex justify-center items-center">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+                  <path
+                    d="M17 11.6V15a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6v-3.4a.6.6 0 0 1 .6-.6h12.8a.6.6 0 0 1 .6.6M12 9c0-1 .714-2 2.143-2v0A2.857 2.857 0 0 0 17 4.143V3.5M8 9v-.5a3 3 0 0 1 3-3v0a2 2 0 0 0 2-2V3" />
+                  <path d="M16 11h2.5a2.5 2.5 0 0 1 0 5H17" />
+                </g>
+              </svg>
+            </div>
+            Take Your Coffee
+          </h3>
+          <h1 class="text-3xl md:text-4xl lg:text-6xl">STEP INTO THE AROMA OF FRESHLY COFFEE</h1>
+          <p>Discover a place where every cup is a masterpiece, crafted with passion and precision. From the rich, bold
+            flavors of our signature blends to the cozy ambiance that feels like home.</p>
+
+          <div class="flex flex-col sm:flex-row justify-between gap-5 items-start sm:items-center mt-5">
+            <a href="#"
+              class="bg-gold rounded-full px-5 py-3 cursor-pointer flex items-center justify-center border-2 border-transparent hover:border-gold hover:text-gold hover:bg-transparent transition-colors">Discover
+              Coffees</a>
+          </div>
+        </div>
+
+        <!-- hero banner -->
+        <div class="w-full h-full z-10">
+          <img src="/assets/img/hero-banner.png" alt="Hero banner">
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ***** about section ***** -->
+    <section class="about_section layout_wrapper" id="about">
+      <div class="layout_container flex flex-col md:flex-row gap-5 justify-between items-center w-full pt-10">
+
+        <!-- about banner -->
+        <div class="w-full h-full order-2 md:order-1">
+          <img src="/assets/img/about-banner.webp" alt="About banner">
+        </div>
+
+        <!-- about content -->
+        <div class="w-full flex flex-col justify-between items-start gap-5 order-1 md:order-2">
+          <h3 class="text-gold flex gap-3 items-center">
+            <div class="flex justify-center items-center">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+                  <path
+                    d="M17 11.6V15a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6v-3.4a.6.6 0 0 1 .6-.6h12.8a.6.6 0 0 1 .6.6M12 9c0-1 .714-2 2.143-2v0A2.857 2.857 0 0 0 17 4.143V3.5M8 9v-.5a3 3 0 0 1 3-3v0a2 2 0 0 0 2-2V3" />
+                  <path d="M16 11h2.5a2.5 2.5 0 0 1 0 5H17" />
+                </g>
+              </svg>
+            </div>
+            About Us
+          </h3>
+
+          <h2 class="text-2xl md:text-3xl lg:text-5xl">Crafting Moments, One Brew at a Time</h2>
+
+          <p>At our coffee shop, every cup tells a story. From the careful selection of premium beans to the artful
+            brewing process, we are dedicated to creating moments of warmth, comfort, and connection.</p>
+
+          <div class="flex flex-col items-start justify-center gap-3">
+            <h4 class="text-xl font-bold">How we are!</h4>
+
+            <div class="flex items-center justify-between gap-5">
+              <div class="text-mute">
+                <h2 class="text-2xl md:text-3xl font-semibold text-gold">5+</h2>
+                <p>Countries Available</p>
+              </div>
+
+              <div class="text-mute">
+                <h2 class="text-2xl md:text-3xl font-semibold text-gold">24/7</h2>
+                <p>Hours Delivery</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ***** products section ***** -->
+    <section class="product_section layout_wrapper bg-dark-gray" id="products">
+      <div class="layout_container pt-10">
+
+        <!-- products title -->
+        <div class="flex flex-col items-center gap-3">
+          <h3 class="text-gold flex gap-3 items-center">
+            <div class="flex justify-center items-center">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+                  <path
+                    d="M17 11.6V15a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6v-3.4a.6.6 0 0 1 .6-.6h12.8a.6.6 0 0 1 .6.6M12 9c0-1 .714-2 2.143-2v0A2.857 2.857 0 0 0 17 4.143V3.5M8 9v-.5a3 3 0 0 1 3-3v0a2 2 0 0 0 2-2V3" />
+                  <path d="M16 11h2.5a2.5 2.5 0 0 1 0 5H17" />
+                </g>
+              </svg>
+            </div>
+            Our Products
+          </h3>
+
+          <h2 class="text-2xl md:text-3xl lg:text-4xl">WHERE FLAVOR MEETS COMFORT AND SERVICES</h2>
+
+          <p>With our fast and reliable Coffee delivery service, your favorite coffee at your house</p>
+        </div>
+
+        <!-- products carousel -->
+        <div class="product_carousel py-10">
+          <div class="product_card cursor-pointer">
+            <div class="w-full">
+              <img src="/assets/img/product1.png" alt="Coffee Product">
+            </div>
+
+            <div class="flex flex-col items-start justify-center gap-3">
+              <p>Roasted Coffee Beans</p>
+              <div class="text-gold">
+                <ion-icon name="star"></ion-icon>
+                <ion-icon name="star"></ion-icon>
+                <ion-icon name="star"></ion-icon>
+                <ion-icon name="star"></ion-icon>
+                <ion-icon name="star-half"></ion-icon>
+              </div>
+              <p>₹ 150</p>
+            </div>
+          </div>
+
+          <div class="product_card cursor-pointer">
+            <div class="w-full">
+              <img src="/assets/img/product2.png" alt="Coffee Product">
+            </div>
+
+            <div class="flex flex-col items-start justify-center gap-3">
+              <p>Super Crema Beans</p>
+              <div class="text-gold">
+                <ion-icon name="star"></ion-icon>
+                <ion-icon name="star"></ion-icon>
+                <ion-icon name="star"></ion-icon>
+                <ion-icon name="star-half"></ion-icon>
+                <ion-icon name="star-outline"></ion-icon>
+              </div>
+              <p>₹ 160</p>
+            </div>
+          </div>
+
+          <div class="product_card cursor-pointer">
+            <div class="w-full">
+              <img src="/assets/img/product3.png" alt="Coffee Product">
+            </div>
+
+            <div class="flex flex-col items-start justify-center gap-3">
+              <p>Black Coffee Beans</p>
+              <div class="text-gold">
+                <ion-icon name="star"></ion-icon>
+                <ion-icon name="star"></ion-icon>
+                <ion-icon name="star"></ion-icon>
+                <ion-icon name="star"></ion-icon>
+                <ion-icon name="star-outline"></ion-icon>
+              </div>
+              <p>₹ 135</p>
+            </div>
+          </div>
+
+          <div class="product_card cursor-pointer">
+            <div class="w-full">
+              <img src="/assets/img/product4.png" alt="Coffee Product">
+            </div>
+
+            <div class="flex flex-col items-start justify-center gap-3">
+              <p>Roasted Instant Coffee</p>
+              <div class="text-gold">
+                <ion-icon name="star"></ion-icon>
+                <ion-icon name="star"></ion-icon>
+                <ion-icon name="star"></ion-icon>
+                <ion-icon name="star"></ion-icon>
+                <ion-icon name="star-half"></ion-icon>
+              </div>
+              <p>₹ 120</p>
+            </div>
+          </div>
+
+          <div class="product_card cursor-pointer">
+            <div class="w-full">
+              <img src="/assets/img/product5.png" alt="Coffee Product">
+            </div>
+
+            <div class="flex flex-col items-start justify-center gap-3">
+              <p>Natural Beans Coffee</p>
+              <div class="text-gold">
+                <ion-icon name="star"></ion-icon>
+                <ion-icon name="star"></ion-icon>
+                <ion-icon name="star"></ion-icon>
+                <ion-icon name="star"></ion-icon>
+                <ion-icon name="star-outline"></ion-icon>
+              </div>
+              <p>₹ 180</p>
+            </div>
+          </div>
+
+          <div class="product_card cursor-pointer">
+            <div class="w-full">
+              <img src="/assets/img/product6.png" alt="Coffee Product">
+            </div>
+
+            <div class="flex flex-col items-start justify-center gap-3">
+              <p>Natural Beans Coffee</p>
+              <div class="text-gold">
+                <ion-icon name="star"></ion-icon>
+                <ion-icon name="star"></ion-icon>
+                <ion-icon name="star"></ion-icon>
+                <ion-icon name="star"></ion-icon>
+                <ion-icon name="star-half"></ion-icon>
+              </div>
+              <p>₹ 155</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ***** pricing section ***** -->
+    <section class="pricing_section layout_wrapper" id="price">
+      <div class="layout_container py-10 space-y-10">
+
+        <!-- coffee pricing title -->
+        <div class="flex flex-col items-center gap-3">
+          <h3 class="text-gold flex gap-3 items-center">
+            <div class="flex justify-center items-center">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+                  <path
+                    d="M17 11.6V15a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6v-3.4a.6.6 0 0 1 .6-.6h12.8a.6.6 0 0 1 .6.6M12 9c0-1 .714-2 2.143-2v0A2.857 2.857 0 0 0 17 4.143V3.5M8 9v-.5a3 3 0 0 1 3-3v0a2 2 0 0 0 2-2V3" />
+                  <path d="M16 11h2.5a2.5 2.5 0 0 1 0 5H17" />
+                </g>
+              </svg>
+            </div>
+            Our Pricing
+          </h3>
+
+          <h2 class="text-2xl md:text-3xl lg:text-4xl">SAVOR EVERY MOMENT, WITHOUT THE PREMIUM PRICE</h2>
+
+          <p>With our elegant premium service, you can enjoy the every moment in your table</p>
+        </div>
+
+        <!-- coffee pricing content -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 mt-5">
+          <div class="pricing_card">
+            <div class="w-full h-25">
+              <img src="/assets/img/cappuccino.png" alt="Coffee Variety">
+            </div>
+
+            <div class="space-y-5">
+              <div class="flex justify-between gap-3 items-center">
+                <h2 class="text-xl font-semibold">Cappuccino</h2>
+                <div class="w-full rounded border-t border-dotted border-gray-600"></div>
+                <p class="text-gold">₹85</p>
+              </div>
+
+              <div class="text-sm text-mute">
+                <p>A smooth blend of espresso, steamed milk, and frothy foam perfectly balanced for a rich, creamy
+                  taste.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pricing_card">
+            <div class="w-full h-25">
+              <img src="/assets/img/black-coffee.png" alt="Coffee Variety">
+            </div>
+
+            <div class="space-y-5">
+              <div class="flex justify-between gap-3 items-center">
+                <h2 class="text-xl font-semibold flex gap-2"><span>Black</span> <span>Coffee</span></h2>
+                <div class="w-full rounded border-t border-dotted border-gray-600"></div>
+                <p class="text-gold">₹65</p>
+              </div>
+
+              <div class="text-sm text-mute">
+                <p>Bold, strong, and simple just pure espresso or brewed coffee at its finest.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pricing_card">
+            <div class="w-full h-25">
+              <img src="/assets/img/espresso.png" alt="Coffee Variety">
+            </div>
+
+            <div class="space-y-5">
+              <div class="flex justify-between gap-3 items-center">
+                <h2 class="text-xl font-semibold">Espresso</h2>
+                <div class="w-full rounded border-t border-dotted border-gray-600"></div>
+                <p class="text-gold">₹95</p>
+              </div>
+
+              <div class="text-sm text-mute">
+                <p>A rich, concentrated shot of coffee bold, intense, and packed with flavor in every drop.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pricing_card">
+            <div class="w-full h-25">
+              <img src="/assets/img/iced-coffee.png" alt="Coffee Variety">
+            </div>
+
+            <div class="space-y-5">
+              <div class="flex justify-between gap-3 items-center">
+                <h2 class="text-xl font-semibold flex gap-2"><span>Iced</span> <span>Coffee</span></h2>
+                <div class="w-full rounded border-t border-dotted border-gray-600"></div>
+                <p class="text-gold">₹90</p>
+              </div>
+
+              <div class="text-sm text-mute">
+                <p>Chilled, refreshing, and perfectly brewed coffee served cold for a cool, smooth kick.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pricing_card">
+            <div class="w-full h-25">
+              <img src="/assets/img/latte.png" alt="Coffee Variety">
+            </div>
+
+            <div class="space-y-5">
+              <div class="flex justify-between gap-3 items-center">
+                <h2 class="text-xl font-semibold">Latte</h2>
+                <div class="w-full rounded border-t border-dotted border-gray-600"></div>
+                <p class="text-gold">₹105</p>
+              </div>
+
+              <div class="text-sm text-mute">
+                <p>A smooth blend of espresso and steamed milk, topped with a light foam creamy and comforting.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pricing_card">
+            <div class="w-full h-25">
+              <img src="/assets/img/mocha.png" alt="Coffee Variety">
+            </div>
+
+            <div class="space-y-5">
+              <div class="flex justify-between gap-3 items-center">
+                <h2 class="text-xl font-semibold">Mocha</h2>
+                <div class="w-full rounded border-t border-dotted border-gray-600"></div>
+                <p class="text-gold">₹75</p>
+              </div>
+
+              <div class="text-sm text-mute">
+                <p>A delicious mix of rich espresso, steamed milk, and chocolate sweet, creamy, and indulgent.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ***** gallery section ***** -->
+    <section class="gallery_section layout_wrapper bg-dark-gray" id="gallery">
+      <div class="layout_container py-10">
+
+        <!-- gallery title -->
+        <div class="flex flex-col items-center gap-3">
+          <h3 class="text-gold flex gap-3 items-center">
+            <div class="flex justify-center items-center">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+                  <path
+                    d="M17 11.6V15a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6v-3.4a.6.6 0 0 1 .6-.6h12.8a.6.6 0 0 1 .6.6M12 9c0-1 .714-2 2.143-2v0A2.857 2.857 0 0 0 17 4.143V3.5M8 9v-.5a3 3 0 0 1 3-3v0a2 2 0 0 0 2-2V3" />
+                  <path d="M16 11h2.5a2.5 2.5 0 0 1 0 5H17" />
+                </g>
+              </svg>
+            </div>
+            Our Gallery
+          </h3>
+
+          <h2 class="text-2xl md:text-3xl lg:text-4xl">COME AND EXPERIENCE THE CLASSY ATMOSPHERE</h2>
+
+          <p>A place where food, design, and ambiance come together to create a experience</p>
+        </div>
+
+        <!-- gallery images -->
+        <div class="gallery_grid mt-10">
+          <div style="grid-area: gallery-1"><img src="/assets/img/gallery-1.jpg" alt="Gallery Images"></div>
+          <div style="grid-area: gallery-2"><img src="/assets/img/gallery-2.jpg" alt="Gallery Images"></div>
+          <div style="grid-area: gallery-3"><img src="/assets/img/gallery-3.jpg" alt="Gallery Images"></div>
+          <div style="grid-area: gallery-4"><img src="/assets/img/gallery-4.jpg" alt="Gallery Images"></div>
+          <div style="grid-area: gallery-5"><img src="/assets/img/gallery-5.jpg" alt="Gallery Images"></div>
+          <div style="grid-area: gallery-6"><img src="/assets/img/gallery-6.jpg" alt="Gallery Images"></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ***** testimonials section ***** -->
+    <section class="testimonials_section layout_wrapper">
+      <div class="layout_container py-10">
+
+        <!-- testimonials title -->
+        <div class="flex flex-col items-center gap-3">
+          <h3 class="text-gold flex gap-3 items-center">
+            <div class="flex justify-center items-center">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+                  <path
+                    d="M17 11.6V15a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6v-3.4a.6.6 0 0 1 .6-.6h12.8a.6.6 0 0 1 .6.6M12 9c0-1 .714-2 2.143-2v0A2.857 2.857 0 0 0 17 4.143V3.5M8 9v-.5a3 3 0 0 1 3-3v0a2 2 0 0 0 2-2V3" />
+                  <path d="M16 11h2.5a2.5 2.5 0 0 1 0 5H17" />
+                </g>
+              </svg>
+            </div>
+            Our Testimonials
+          </h3>
+
+          <h2 class="text-2xl md:text-3xl lg:text-4xl">HEAR FROM THOSE WHO KNOW US BEST</h2>
+
+          <p>Curious about what makes us special? Check out real feedback from our happy customers</p>
+        </div>
+
+        <!-- testimonials carousel -->
+        <div class="testimonial_carousel mt-10">
+          <div class="testimonial_card">
+            <p class="w-full text-2xl font-semibold">"Best coffee in town! Always fresh and the staff is so friendly."
+            </p>
+            <div class="flex text-mute gap-3 items-center">
+              <p>Emma,</p>
+              <p>Singapore</p>
+            </div>
+          </div>
+
+          <div class="testimonial_card">
+            <p class="w-full text-2xl font-semibold">"A cozy spot with great vibes. Perfect for catching up with
+              friends!"</p>
+            <div class="flex text-mute gap-3 items-center">
+              <p>Gokila,</p>
+              <p>India</p>
+            </div>
+          </div>
+
+          <div class="testimonial_card">
+            <p class="w-full text-2xl font-semibold">"I love the variety of drinks here. My new go to place for coffee!"
+            </p>
+            <div class="flex text-mute gap-3 items-center">
+              <p>Eva,</p>
+              <p>Malasya</p>
+            </div>
+          </div>
+
+          <div class="testimonial_card">
+            <p class="w-full text-2xl font-semibold">"Great service and even better espresso. Highly recommend!"</p>
+            <div class="flex text-mute gap-3 items-center">
+              <p>Liam,</p>
+              <p>Singapore</p>
+            </div>
+          </div>
+
+          <div class="testimonial_card">
+            <p class="w-full text-2xl font-semibold">"The atmosphere is amazing, and the coffee never disappoints!"</p>
+            <div class="flex text-mute gap-3 items-center">
+              <p>Aravind,</p>
+              <p>India</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ***** footer section ***** -->
+  <footer class="footer_section layout_wrapper bg-dark-gray">
+    <div class="layout_container py-10 space-y-10">
+
+      <div class="footer_links flex flex-col md:flex-row justify-between items-center gap-5">
+        <div class="space-y-5">
+          <div class="w-25 h-10">
+            <img src="/assets/img/logo-bg.png" alt="Coffee Shop Logo">
+          </div>
+
+          <p class="text-sm text-mute">Discover a place where every cup is a masterpiece, crafted with passion and
+            precision.</p>
+        </div>
+
+        <div class="flex justify-start md:justify-center">
+          <div class="flex flex-col items-start gap-2">
+            <h4 class="text-xl font-semibold">Pages</h4>
+            <a class="text-mute text-sm hover:text-gold transition-colors" href="#home">Home</a>
+            <a class="text-mute text-sm hover:text-gold transition-colors" href="#about">About</a>
+            <a class="text-mute text-sm hover:text-gold transition-colors" href="#products">Products</a>
+            <a class="text-mute text-sm hover:text-gold transition-colors" href="#price">Pricing</a>
+          </div>
+        </div>
+
+        <div class="flex justify-start md:justify-center">
+          <div class="space-y-4">
+            <div class="space-y-2">
+              <h4 class="text-xl font-semibold">Opening Time</h4>
+              <p class="text-sm text-mute">MON - FRI [9:30AM - 10:30PM]</p>
+            </div>
+
+            <div class="space-y-2">
+              <h4 class="text-xl font-semibold">Contact Us</h4>
+              <p class="flex gap-2 items-center text-sm text-mute"><ion-icon name="call"></ion-icon> +91 987654321</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="text-center text-sm text-mute">2025 © Chai. Coffee Shop website made by
+        <a class="text-gold hover:text-amber-800 transition-colors cursor-pointer"
+          href="https://github.com/awizp">Vishnuprakash</a>
+      </p>
+
+    </div>
+  </footer>
+
+  <!-- ***** Ionic icons scripts ***** -->
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+
+</html>

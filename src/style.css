@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+    /* custom colors */
+    --color-gold: hsl(30, 72%, 47%);
+    --color-light-gold: hsl(36, 61%, 64%);
+    --color-dark-gray: hsl(0, 0%, 8%);
+    --color-gray: hsl(0, 0%, 11%);
+    --color-light-gray: hsl(0, 0%, 12%);
+    --color-mute: hsl(0, 1%, 49%);
+    --color-white: hsl(0, 0%, 100%);
+    --color-black: hsl(0, 0%, 0%);
+
+    /* custom fonts */
+    --font-dm-sans: "DM Sans", sans-serif;
+    --font-poppins: "Poppins", sans-serif;
+    --font-meddon: "Meddon", cursive, sans-serif;
+
+    /* custom breakpoint */
+    --breakpoint-xs: calc(450/16 * 1rem);
+}
+
+@layer components {
+    .pricing_card {
+        @apply flex flex-col xs:flex-row gap-2 justify-between items-center p-3 xs:pe-10 py-5 bg-dark-gray rounded cursor-pointer;
+    }
+
+    .testimonial_card {
+        @apply flex flex-col text-center justify-center items-center gap-3 bg-dark-gray rounded-xl;
+    }
+}
